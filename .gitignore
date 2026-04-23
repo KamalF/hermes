@@ -12,10 +12,11 @@ planka_users.json
 redmine_users.json
 Intersec_CA.crt
 
-# Local Claude Code settings (settings.local.json and empty runtime dirs)
+# Local Claude Code settings and sandbox null-device mounts
 .claude/settings.local.json
-.claude/agents/
-.claude/commands/
+.claude/agents
+.claude/commands
+.claude/settings.json
 
 # Sandbox null-device mounts (not real files)
 .bash_profile
