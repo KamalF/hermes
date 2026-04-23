@@ -1,0 +1,29 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+
+# Runtime data files (contain PII / internal credentials — kept locally, not committed)
+planka_users.json
+redmine_users.json
+Intersec_CA.crt
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Sandbox null-device mounts (not real files)
+.bash_profile
+.bashrc
+.gitconfig
+.gitmodules
+.idea
+.mcp.json
+.profile
+.ripgreprc
+.vscode
+.zprofile
+.zshrc
