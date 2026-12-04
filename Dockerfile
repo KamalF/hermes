@@ -5,7 +5,7 @@ COPY pyproject.toml uv.lock ./
 COPY src/ src/
 RUN uv sync --frozen --no-dev --no-editable
 
-FROM python:3.13-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 COPY --from=builder /app/.venv /app/.venv
 COPY planka_users.json /app/planka_users.json
